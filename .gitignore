@@ -31,3 +31,6 @@ local.properties
 .externalNativeBuild
 .cxx
 local.properties
+# Kotlin / IDE caches
+.kotlin/
+
